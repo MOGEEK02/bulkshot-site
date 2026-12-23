@@ -1,4 +1,4 @@
-# Website for Snapwhite
+# Website for Batch Photo Tools
 
 Apple needs a public Privacy Policy URL and Support URL. These pages are that website.
 
